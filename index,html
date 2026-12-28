@@ -1,0 +1,7 @@
+name = "Abdul Saboor"
+age = 20
+
+print("Hello, World!")
+print("My name is", name)
+print(name = "Abdul Saboor"
+age = 2o
